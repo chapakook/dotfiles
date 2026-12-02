@@ -119,3 +119,14 @@ qshift() { pkill -9 -f "Shiftee Desktop"; }
 
 
 export PATH="$HOME/.local/bin:$PATH"
+
+PSTACK_PRESETS="${${(%):-%x}:A:h:h}/claude/pstack-presets"
+pstack-preset() {
+  if [ -z "$1" ]; then
+    echo "현재: $(basename "$(readlink ~/.claude/pstack-models.md)" .md)"
+    echo "목록: $(cd "$PSTACK_PRESETS" && print -- *.md(:r))"
+    return
+  fi
+  [ -f "$PSTACK_PRESETS/$1.md" ] || { echo "없는 프리셋: $1" >&2; return 1; }
+  ln -sf "$PSTACK_PRESETS/$1.md" ~/.claude/pstack-models.md && echo "pstack 프리셋: $1 (새 세션부터 적용)"
+}
