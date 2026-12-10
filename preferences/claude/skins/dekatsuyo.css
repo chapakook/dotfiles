@@ -1,0 +1,18 @@
+/* 스킨: 데카츠요 (dekatsuyo) — 노란 털 몸통 + 검은 다리. 다크에서 노란 빛이 가장 또렷함 */
+:root{color-scheme:light dark;
+  --bg:light-dark(#FFFFFF,#141310);
+  --card:light-dark(#FFFFFF,#1D1B16);
+  --panel:light-dark(#FBF7EC,#27241D);
+  --ink:light-dark(#26221A,#F3EFE4);
+  --mut:light-dark(#857D6C,#A39C8A);
+  --line:light-dark(#F1EAD6,#33302A);
+  --stroke:light-dark(#C4B99E,#5E584B);
+  --key:light-dark(#F5D97A,#F5D97A);
+  --strong:light-dark(#6E5600,#FBE7A6);
+  --soft:light-dark(#FFF9E6,#2B2716);
+  --on:light-dark(#2A2316,#231C08);
+  --bad:light-dark(#E0574A,#FF8A7E);
+  --badsoft:light-dark(#FDF0EE,#3A2422);
+  --warn:light-dark(#F2A65A,#F2A65A);
+  --warnsoft:light-dark(#FDEFE1,#35281A);
+}

@@ -443,6 +443,10 @@ link_claude() {
         ln -sf "$PREFS_DIR/claude/settings.local.json" ~/.claude/settings.local.json
         echo "  ✓ Claude settings 링크됨"
     fi
+    if [ -d "$PREFS_DIR/claude/skins" ]; then
+        ln -sfn "$PREFS_DIR/claude/skins" ~/.claude/skins
+        echo "  ✓ 아티팩트 스킨 링크됨"
+    fi
     case "$(readlink ~/.claude/pstack-models.md)" in
         "$PREFS_DIR/claude/pstack-presets/"*) echo "  ✓ pstack 프리셋 유지됨" ;;
         *)

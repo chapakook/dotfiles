@@ -1,0 +1,57 @@
+/* 스킨 3종. 기본=document, <html data-skin="momonga|dekatsuyo">로 전환. 라이트·다크는 시스템 또는 data-theme */
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* 도큐먼트: 본문 16px / 줄간격 1.75, h2는 위에 얇은 구분선 / 강조색은 파랑 하나. 점선 = 사본·제안, 굵은 파랑 테두리 = 지금 만드는 것 / 상태 태그는 옅은 배경 + 진한 글자(결정·제안·미결) / 다이어그램은 얇은 회색 선, 영역은 연회색 판, ID는 모노 폰트 */
+:root{
+  --bg:light-dark(#FFFFFF,#15181D);
+  --card:light-dark(#FFFFFF,#15181D);
+  --panel:light-dark(#F6F7F9,#1D2128);
+  --ink:light-dark(#1D2129,#E3E6EA);
+  --mut:light-dark(#5F6673,#A3ABB6);
+  --line:light-dark(#DDE1E6,#2F353E);
+  --stroke:light-dark(#9AA3AE,#5D6672);
+  --key:light-dark(#2F5A86,#8CB3DC);
+  --strong:light-dark(#2F5A86,#8CB3DC);
+  --soft:light-dark(#EAF1F8,#1C2836);
+  --on:light-dark(#FFFFFF,#15181D);
+  --bad:light-dark(#9A3B31,#EF8A7E);
+  --badsoft:light-dark(#F8E6E3,#3E2220);
+  --warn:light-dark(#7A5A12,#E0B060);
+  --warnsoft:light-dark(#F5EEDD,#2C2618);
+}
+/* 모몬가: 파스텔 키 색은 면(버튼·배지·연결선)에만, 그 위 글자는 on / 글자·얇은 선은 strong / 문제는 빨강, 경고는 노랑 면 */
+:root[data-skin=momonga]{
+  --bg:light-dark(#FFFFFF,#151A1F);
+  --card:light-dark(#FFFFFF,#1B222A);
+  --panel:light-dark(#F1F6FA,#222B35);
+  --ink:light-dark(#24303B,#E8EEF3);
+  --mut:light-dark(#7A8794,#8E9BA8);
+  --line:light-dark(#E6EEF4,#2A343E);
+  --stroke:light-dark(#A9B6C2,#4A5866);
+  --key:light-dark(#A8D1EE,#A8D1EE);
+  --strong:light-dark(#3E6F96,#CDE6F7);
+  --soft:light-dark(#F1F8FD,#1F2C38);
+  --on:light-dark(#1B2B3A,#13202B);
+  --bad:light-dark(#E0574A,#FF8A7E);
+  --badsoft:light-dark(#FDF0EE,#3A2422);
+  --warn:light-dark(#F7C873,#F7C873);
+  --warnsoft:light-dark(#FEF6E4,#332B1A);
+}
+/* 데카츠요: 노란 키 색은 면에만, 그 위 글자는 on / 글자·얇은 선은 strong(진한 겨자) / 경고는 주황 쪽으로 떨어뜨려 노랑과 구분 */
+:root[data-skin=dekatsuyo]{
+  --bg:light-dark(#FFFFFF,#141310);
+  --card:light-dark(#FFFFFF,#1D1B16);
+  --panel:light-dark(#FBF7EC,#27241D);
+  --ink:light-dark(#26221A,#F3EFE4);
+  --mut:light-dark(#857D6C,#A39C8A);
+  --line:light-dark(#F1EAD6,#33302A);
+  --stroke:light-dark(#C4B99E,#5E584B);
+  --key:light-dark(#F5D97A,#F5D97A);
+  --strong:light-dark(#6E5600,#FBE7A6);
+  --soft:light-dark(#FFF9E6,#2B2716);
+  --on:light-dark(#2A2316,#231C08);
+  --bad:light-dark(#E0574A,#FF8A7E);
+  --badsoft:light-dark(#FDF0EE,#3A2422);
+  --warn:light-dark(#F2A65A,#F2A65A);
+  --warnsoft:light-dark(#FDEFE1,#35281A);
+}

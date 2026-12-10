@@ -27,3 +27,10 @@ When committing to d3v1n8 repositories:
 - 결과는 다른 좌석과 똑같이 판정·합성에 넣고, 보고할 때 출처를 엔트리 이름으로 표시한다.
 - 패널·리뷰 좌석의 codex가 실패하거나 결과가 없으면 그 좌석을 빼고 진행하며 그렇다고 알린다. 구현 역할은 위 구현 규칙을 따른다.
 - 프리셋은 `pstack-preset <claude|codex|claude+codex>`로 바꾼다. `/setup-pstack`은 링크된 프리셋 파일을 직접 덮어쓰고 `codex:` 엔트리를 지울 수 있으니, 재실행 후 프리셋 파일을 확인한다.
+
+## 아티팩트 스킨
+
+아티팩트·HTML 시각화를 만들 때 `~/.claude/skins/`의 스킨을 쓴다.
+- 기본은 `document.css`(스킨 이름을 말하지 않으면 항상). 사용자가 "모몬가"·"데카츠요"라고 하면 `momonga.css`·`dekatsuyo.css`.
+- 파일 내용을 읽어 페이지 `<style>`에 그대로 넣는다(아티팩트는 외부 파일을 못 불러옴). 색을 새로 만들지 않는다.
+- 쓰는 규칙은 `~/.claude/skins/README.md`를 따른다.

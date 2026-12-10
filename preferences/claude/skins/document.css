@@ -1,0 +1,18 @@
+/* 스킨: 도큐먼트 (document) — 차분한 설계 문서. 흰 바탕 한 단, 파랑 하나만 강조, 상태는 옅은 색 태그 */
+:root{color-scheme:light dark;
+  --bg:light-dark(#FFFFFF,#15181D);
+  --card:light-dark(#FFFFFF,#15181D);
+  --panel:light-dark(#F6F7F9,#1D2128);
+  --ink:light-dark(#1D2129,#E3E6EA);
+  --mut:light-dark(#5F6673,#A3ABB6);
+  --line:light-dark(#DDE1E6,#2F353E);
+  --stroke:light-dark(#9AA3AE,#5D6672);
+  --key:light-dark(#2F5A86,#8CB3DC);
+  --strong:light-dark(#2F5A86,#8CB3DC);
+  --soft:light-dark(#EAF1F8,#1C2836);
+  --on:light-dark(#FFFFFF,#15181D);
+  --bad:light-dark(#9A3B31,#EF8A7E);
+  --badsoft:light-dark(#F8E6E3,#3E2220);
+  --warn:light-dark(#7A5A12,#E0B060);
+  --warnsoft:light-dark(#F5EEDD,#2C2618);
+}

@@ -1,0 +1,18 @@
+/* 스킨: 모몬가 (momonga) — 흰 털 + 파스텔 하늘빛. 기본 시그니처 */
+:root{color-scheme:light dark;
+  --bg:light-dark(#FFFFFF,#151A1F);
+  --card:light-dark(#FFFFFF,#1B222A);
+  --panel:light-dark(#F1F6FA,#222B35);
+  --ink:light-dark(#24303B,#E8EEF3);
+  --mut:light-dark(#7A8794,#8E9BA8);
+  --line:light-dark(#E6EEF4,#2A343E);
+  --stroke:light-dark(#A9B6C2,#4A5866);
+  --key:light-dark(#A8D1EE,#A8D1EE);
+  --strong:light-dark(#3E6F96,#CDE6F7);
+  --soft:light-dark(#F1F8FD,#1F2C38);
+  --on:light-dark(#1B2B3A,#13202B);
+  --bad:light-dark(#E0574A,#FF8A7E);
+  --badsoft:light-dark(#FDF0EE,#3A2422);
+  --warn:light-dark(#F7C873,#F7C873);
+  --warnsoft:light-dark(#FEF6E4,#332B1A);
+}
